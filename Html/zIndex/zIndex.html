@@ -1,0 +1,50 @@
+<html>
+    <head>
+        <style>
+            .index{
+                background-color: black;
+                color: white;
+                height: 80%;
+                width: 80%;
+                opacity: 0.8;
+                position: absolute;
+                z-index: 1;
+                margin: 50px;
+                display: none;
+            }
+            .bg{
+                background-color: seagreen;
+                color: black;
+                height: 200px;
+                width: 250px;
+                position: absolute;
+                z-index: 2;
+                margin: 100px 200px;
+                padding:25px ;
+                display: none;
+            }
+        </style>
+    </head>   
+    <body>
+        <button onclick="show()">Show</button>
+        <div class="bg">
+            <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Odio debitis labore nulla veritatis repudiandae vero magni repellat illum animi consequuntur pariatur consequatur rem adipisci, consectetur impedit aliquid quidem harum voluptatem.</p>
+            <button onclick="closed()">Close</button>
+        </div>
+        <div class="index"></div>
+        
+        <script>
+            var bg=document.querySelector(".bg")
+            var index=document.querySelector(".index")
+
+            function show(){
+                bg.style.display="block"
+                index.style.display="block"
+            }
+            function closed(){
+                bg.style.display="none"
+                index.style.display="none"
+            }
+        </script>
+    </body>
+</html>
